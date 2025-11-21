@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.pytest_cache/
+
+# Coverage and reports
+.coverage
+htmlcov/
+
+# Mypy
+.mypy_cache/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# pip wheel metadata
+pip-wheel-metadata/
+
